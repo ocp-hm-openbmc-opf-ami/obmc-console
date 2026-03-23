@@ -77,6 +77,7 @@ server = executable(
     'console-socket.c',
     'console-mux.c',
     log_handler,
+    'text-log-handler.c',
     'ringbuffer.c',
     'socket-handler.c',
     'tty-handler.c',
